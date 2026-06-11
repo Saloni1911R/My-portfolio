@@ -1,0 +1,140 @@
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    margin: 0;
+    background-color: #0a0a0a;
+    color: #d1d5db;
+}
+
+.navbar{
+    display: flex;
+    padding: 10px 30px;
+    background-color: #111827;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.logo h2{
+    color: #38bdf8;
+    margin: 0;
+}
+
+.navitem a{
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 20px;
+    padding: 15px 20px;
+    transition: 0.3s;
+}
+
+.navitem a:hover{
+    color: #38bdf8;
+}
+
+h1{
+    text-align: center;
+    color: #38bdf8;
+}
+
+p{
+    text-align: center;
+    color: #d1d5db;
+    font-size: 20px;
+}
+
+a{
+    color: #38bdf8;
+    font-size: 20px;
+}
+
+#home{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.home-content{
+    text-align: center;
+}
+
+.home-content h1{
+    font-size: 4rem;
+    margin-bottom: 10px;
+}
+
+.home-content p{
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+.home-content a{
+    background-color: #38bdf8;
+    color: #000;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+#projects{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 80px 50px;
+    flex-wrap: wrap;
+}
+
+.project{
+    background-color: #1b2433;
+    color: #d1d5db;
+    padding: 30px;
+    border-radius: 12px;
+    width: 400px;
+    height: 300px;
+    border: 2px solid #38bdf8;
+}
+
+.project h2{
+    color: #22d3ee;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#about{
+    background-color: #111827;
+    padding: 80px 50px;
+    color: white;
+    text-align: center;
+}
+
+#about p{
+    max-width: 800px;
+    margin: auto;
+    font-size: 1.2rem;
+}
+
+#contact{
+    padding: 80px 50px;
+    text-align: center;
+    color: white;
+}
+
+#contact a{
+    display: inline-block;
+    margin: 10px;
+    text-decoration: none;
+    color: #38bdf8;
+    font-size: 1.2rem;
+    transition: 0.3s;
+}
+
+#contact a:hover{
+    color: white;
+}
